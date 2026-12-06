@@ -1,10 +1,4 @@
-<div align="center">
-
-</div>
-
-<br/>
-
-After 2 years at **42 Belgium**, I am now studying **systems security**. I work mainly in **C and C++** — system programming, networking, concurrency and actually expanding into **backend development** .
+After 2 years at **42 Belgium**, I am now studying **systems security**. I work mainly in **C and C++** — system programming, networking, concurrency — and I am currently expanding into **backend development**.
 
 ### Languages
 
@@ -44,12 +38,3 @@ After 2 years at **42 Belgium**, I am now studying **systems security**. I work 
 | **Systems** | memory management · multithreading & concurrency · state machines · sockets · client–server architecture |
 | **Backend** | REST API design · relational data modeling · SQL constraints & transactions · parameterized queries · HTTP error handling |
 | **Networking & infra** | TCP/IP · HTTP · TLS · subnetting · containerized services · Linux system administration |
-
----
-
-<div align="center">
-
-[![Email](https://img.shields.io/badge/Email-161B22?style=for-the-badge&logo=gmail&logoColor=6C9BFF)](mailto:feyta19@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-161B22?style=for-the-badge&logo=github&logoColor=white)](https://github.com/feyyta)
-
-</div>
