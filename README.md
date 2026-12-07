@@ -1,4 +1,4 @@
-After 2 years at **42 Belgium**, I am now studying **systems security**. — system programming, concurrency — and I am currently expanding into **backend development / networking**.
+After 2 years at **42 Belgium**, I am now studying **systems security** and I am currently expanding into **backend development / networking**.
 
 ### Languages
 
